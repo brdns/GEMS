@@ -51,7 +51,7 @@ GEMS has the key attributes required to support and sustain such a community.
 
 # Resources
 
-The **GEMS documentation, pre-defined model libraries and quick-start examples** are hosted in the GitHub repository: [GEMS](https://github.com/AntaresSimulatorTeam/Gems)
+The **GEMS documentation, pre-defined model libraries and quick-start examples** are hosted in the GitHub repository: [GEMS](https://github.com/AntaresSimulatorTeam/GEMS)
 
 The following **interpreters** can be used to run GEMS modelling language :
 
@@ -62,3 +62,27 @@ The following **interpreters** can be used to run GEMS modelling language :
 
 - [Antares Legacy Models to GEMS Converter](https://github.com/AntaresSimulatorTeam/AntaresLegacyModels-to-GEMS-Converter) : a Python package that enables the migration of Antares Legacy Models to GEMS.
 - [PyPSA to GEMS Converter](https://github.com/AntaresSimulatorTeam/PyPSA-to-GEMS-Converter), a stand-alone Python package to export PyPSA [Networks](https://docs.pypsa.org/v1.0.2/user-guide/design/#network-object) as [GEMS system](doc/user-guide/input-files/system.md). This converter supports [PyPSA two-stage stochastic optimization problems](https://docs.pypsa.org/v1.0.2/user-guide/optimization/stochastic/): such problems can be addressed by GEMS [interpreters](doc/overview/architecture.md) and solved with [Antares Xpansion's Benders decomposition algorithm](https://antares-xpansion.readthedocs.io/en/stable/).
+
+# Using GEMS
+
+Install one of the interpreters listed above, then follow the [Getting Started guide](https://gems-energy.readthedocs.io/en/latest/getting-started/installation/modeler-installation/).
+The [User Guide](https://gems-energy.readthedocs.io/en/latest/user-guide/introduction/) describes the language and the input files, and the [examples](https://gems-energy.readthedocs.io/en/latest/examples/overview-examples/) provide studies that are ready to run.
+
+# Contributing
+
+Contributions are welcome. The [contribution guide](doc/support/contributing.md) explains how to propose a change.
+
+# Support
+
+Questions, bug reports and feature requests go to the [issue tracker](https://github.com/AntaresSimulatorTeam/GEMS/issues) of this repository.
+Issues that concern an interpreter or a converter go to the tracker of that project, listed on the [contact page](doc/support/contact.md). The [FAQ](doc/support/faq.md) answers common questions.
+
+Project meetings: TO BE CONFIRMED BY THE MAINTAINERS.
+
+# Releases
+
+Published versions are listed on the [releases page](https://github.com/AntaresSimulatorTeam/GEMS/releases). Changes are described in the [release notes](doc/home/release-notes.md).
+
+# License
+
+GEMS is licensed under the [Mozilla Public License 2.0](LICENSE).
