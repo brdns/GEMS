@@ -1,0 +1,72 @@
+# Copyright (c) 2026, RTE (https://www.rte-france.com)
+#
+# See AUTHORS.txt
+#
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+#
+# SPDX-License-Identifier: MPL-2.0
+#
+# This file is part of the Antares project.
+
+version = 1
+
+# Files without a license header: formats without comments, documentation,
+# study data, and files that must stay byte-identical to a tracked checksum.
+# Not listed, on purpose: the third-party logos in doc/assets/ and the
+# PyPSA-Eur network under doc/examples/notebooks/tutorial-two-pypsa-eur/pypsa-eur/.
+[[annotations]]
+path = [
+  ".gitignore",
+  ".mlc_config.json",
+  ".github/*.md",
+  ".github/ISSUE_TEMPLATE/**",
+  ".github/CODEOWNERS",
+  "*.md",
+  "AUTHORS.txt",
+  "dependencies.json",
+  "mlc_config.json",
+  "pyproject.toml",
+  "uv.lock",
+  "doc/**/*.md",
+  "doc/javascripts/yaml-loader.js",
+  "doc/stylesheets/**",
+  "doc/assets/*.drawio",
+  "doc/assets/0_*",
+  "doc/assets/1_Scheme_classical_OOME.png",
+  "doc/assets/2_*",
+  "doc/assets/3_*",
+  "doc/assets/4_*",
+  "doc/assets/5_antares_sim_logo.webp",
+  "doc/assets/6_*",
+  "doc/assets/Architecture_*.png",
+  "doc/assets/Context_Gems_Example_Model.png",
+  "doc/assets/Core_concept_*.png",
+  "doc/assets/Gems_core_concepts.png",
+  "doc/assets/architectural_overview.png",
+  "doc/assets/community.png",
+  "doc/assets/domains.png",
+  "doc/assets/gemsV2.png",
+  "doc/assets/template_banner.svg",
+  "doc/assets/tuto_invest_*.png",
+  "doc/examples/notebooks/tutorial-one-unit-commitment/**",
+  "doc/examples/notebooks/tutorial-two-pypsa-eur/.dockerignore",
+  "doc/examples/notebooks/tutorial-two-pypsa-eur/docker-tuto-pypsa-gems/**",
+  "doc/examples/notebooks/tutorial-three-investment/**",
+  "doc/examples/notebooks/tutorial-four-antares-legacy/**",
+  "libraries/*.md",
+  "libraries/*.sha256",
+  "libraries/basic_models_library.yml",
+  "resources/**",
+  "tests/**/__init__.py",
+]
+SPDX-FileCopyrightText = "Copyright (c) 2025, RTE (https://www.rte-france.com)"
+SPDX-License-Identifier = "MPL-2.0"
+
+# The saved solver output in the notebooks prints a copyright line of its own.
+[[annotations]]
+path = "doc/examples/notebooks/**/*.ipynb"
+precedence = "override"
+SPDX-FileCopyrightText = "Copyright (c) 2025, RTE (https://www.rte-france.com)"
+SPDX-License-Identifier = "MPL-2.0"
