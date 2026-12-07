@@ -1,0 +1,10 @@
+Github identifiers of authors, in alphabetical order:
+
+aoustry
+flomnes
+GuillaumeMaistre
+Juliette-Gerbaux
+nikolaredstork
+payetvin
+slcorrensi
+tbittar
