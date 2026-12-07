@@ -1,0 +1,25 @@
+# Third-party material
+
+The files below are not covered by the primary license of this repository ([MPL-2.0](LICENSE)), or their origin still has to be confirmed. Logos remain the property of their owners and are shown only to name the tool or organisation.
+
+The Python dependencies are installed by `uv` from `pyproject.toml` and `uv.lock`. They are not redistributed in this repository and are not listed here.
+
+| File | Content | Used in | Rights holder | License or terms of use |
+|---|---|---|---|---|
+| `doc/assets/1_modelica_logo.png` | Modelica logo | `doc/overview/difference-with-other-languages.md` | Modelica Association | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/1_gams_logo.png` | GAMS logo | `doc/overview/difference-with-other-languages.md` | GAMS | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/1_linopy_logo.webp` | linopy logo | `doc/overview/difference-with-other-languages.md` | PyPSA Developers | The linopy repository is under [MIT](https://github.com/PyPSA/linopy/blob/master/LICENSE.txt) and states no separate terms for its logo. This copy differs from the upstream files. TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/1_pypsa_logo.png` | PyPSA logo | `doc/overview/difference-with-other-languages.md` | PyPSA Contributors | The PyPSA repository declares the images under `docs/` as CC-BY-4.0 in its [REUSE.toml](https://github.com/PyPSA/PyPSA/blob/master/REUSE.toml). This copy differs from the upstream files. TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/1_plexos_logo.webp` | PLEXOS logo | `doc/overview/difference-with-other-languages.md` | Energy Exemplar | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/5_antares_sim_logo.webp` | Antares Simulator logo | `doc/overview/difference-with-other-languages.md`, `doc/overview/gems-interpreters/antares-simulator.md` | RTE | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/4_RTE_logo.png` | RTE logo | `doc/home/users.md` | RTE | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/7_RTEi_logo.png` | RTE international logo | `doc/home/users.md` | RTE international | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/logo_planeterr.png` | PlaneTerr project logo | `doc/home/users.md` | TO BE CONFIRMED BY THE MAINTAINERS | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/1_logo_mines_paris.png` | Mines Paris - PSL logo | `doc/home/users.md` | Mines Paris - PSL | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/1_logo_TU_delft.png` | TU Delft logo | `doc/home/users.md` | TU Delft | TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/assets/github-mark.svg` | GitHub mark | Not used | GitHub | [GitHub Logo Policy](https://docs.github.com/en/site-policy/other-site-policies/github-logo-policy) and [logo usage rules](https://brand.github.com/foundations/logo) |
+| `doc/assets/community.png`, `doc/assets/2_adequacy_scheme.png`, `doc/assets/Architecture_GEMS.png`, `doc/assets/Architecture_OOME.png`, `doc/assets/Gems_core_concepts.png`, `doc/assets/Core_concept_*.png` | Diagrams that embed icons and pictures (people, gears, a puzzle cube, a YAML file icon, industry pictograms). `Architecture_GEMS.png` also embeds the Antares Simulator logo | `README.md`, `doc/index.md`, `doc/home/key-principles.md`, `doc/overview/architecture.md`, `doc/getting-started/quick-start/adequacy-overview.md` | TO BE CONFIRMED BY THE MAINTAINERS | Origin of the embedded icons and pictures: TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/javascripts/mathjax.js` | MathJax configuration, same text as the snippet of the [Material for MkDocs documentation](https://squidfunk.github.io/mkdocs-material/reference/math/) | `mkdocs.yml` | Material for MkDocs author | [MIT](https://github.com/squidfunk/mkdocs-material/blob/master/LICENSE) |
+| `doc/examples/notebooks/tutorial-two-pypsa-eur/pypsa-eur/resources/networks/base_s_1_elec.nc` | Network file produced by the PyPSA-Eur workflow (its metadata names PyPSA-Eur `v2026.02.0`) | `doc/examples/notebooks/tutorial-two-pypsa-eur/tutorial_pypsa_eur_gemspy.ipynb`, `tests/e2e_tests/test_pypsa_eur_tutorial.py` | PyPSA-Eur authors and the providers of its input data | PyPSA-Eur [lists several licenses](https://pypsa-eur.readthedocs.io/en/latest/licenses/) and says that other terms apply to its input data. License of this file: TO BE CONFIRMED BY THE MAINTAINERS |
+| `doc/examples/notebooks/*/*.ipynb` (four notebooks) | Saved output cells with log text printed by HiGHS 1.15.1. The notebook of tutorial two also holds log lines of PyPSA and linopy | `doc/examples/` | HiGHS | The saved banner reads "Copyright (c) 2026 under MIT licence terms". See the [HiGHS license](https://github.com/ERGO-Code/HiGHS/blob/master/LICENSE.txt) |
+| `settings/resources/study.ico` in `resources/Documentation_Examples/Hybrid_Study/` and in `doc/examples/notebooks/tutorial-four-antares-legacy/antares_legacy_study_for_converter_tutorial/`, and inside the two archives `resources/e2e_studies/antares_legacy_models/*/Antares-Simulator-*.zip` | Icon file of an Antares Simulator study folder | Study folders used by the documentation and the end-to-end tests | TO BE CONFIRMED BY THE MAINTAINERS | TO BE CONFIRMED BY THE MAINTAINERS |
