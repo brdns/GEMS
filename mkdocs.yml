@@ -49,6 +49,9 @@ markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
   - footnotes
+  # Lets doc/support/contributing.md include CONTRIBUTING.md from the repository root.
+  - pymdownx.snippets:
+      check_paths: true
   - pymdownx.tabbed:
       alternate_style: true
   - pymdownx.tabbed:
