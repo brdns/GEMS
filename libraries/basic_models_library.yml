@@ -240,4 +240,4 @@ library:
         - id: objective
           expression: sum(slack * slack_penalty)
 
-# Trial of the checksum workflow, step 1.
+# Trial of the checksum workflow, step 2.
