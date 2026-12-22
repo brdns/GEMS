@@ -207,6 +207,8 @@ Affected modules. Breaking changes or backward-compatible?
 When merging with **Squash & Merge**, GitHub pre-fills the commit message with every individual commit title from the branch. **Always replace this with a manually written message before confirming the merge.**
 Auto-generated concatenations like `fix comments, fix comments` or `fix(ruff): fix linting` add noise and make the git log unreadable.
 
+Keep one `Signed-off-by` line for each author of the branch, copied from their commits. The squash commit replaces the signed-off commits, so without these lines `main` loses the [Developer Certificate of Origin](https://developercertificate.org/) sign-off.
+
 Use one of the two formats below depending on the size of the PR:
 
 **Option A - Flat bullet list** (suitable for most PRs):
@@ -218,6 +220,7 @@ feat(scope): short description of what the PR delivers
 - Skip pure fixup commits - if it wouldn't go in a changelog, leave it out
 
 Co-authored-by: Name <email>
+Signed-off-by: Name <email>
 ```
 
 **Option B - Structured sections** (suitable for larger PRs with many concerns):
@@ -238,6 +241,7 @@ High-level description of what this PR achieves.
 - Minor fixes, dependency updates, removed files
 
 Co-authored-by: Name <email>
+Signed-off-by: Name <email>
 ```
 
 The first line follows the [Conventional Commits](https://www.conventionalcommits.org/) format: `<type>(<scope>): <description>`. Common types are `feat`, `fix`, `docs`, `refactor`, `chore`, `perf`, `test`.
@@ -369,6 +373,7 @@ Each repository automatically maintains SHA256 checksum files alongside its libr
 - If no `.sha256` file exists → generated and committed back to the branch automatically.
 - If the hash matches the stored one → no action.
 - If the hash differs → `.sha256` file updated and committed back to the branch automatically.
+- On an open release PR, the checks of this automatic commit wait for approval: a maintainer clicks **Approve workflows to run** in the PR.
 
 > ⚠️ **WARNING: THE CHECKSUM WORKFLOW FIRES WHENEVER YOU PUSH TO A `release/**` OR `hotfix/**` BRANCH AND THE PUSH CONTAINS LIBRARY YAML CHANGES — WHETHER YOU EDITED THE LIBRARY DIRECTLY ON THAT BRANCH OR THE LIBRARY WAS ALREADY MODIFIED IN THE COMMITS CARRIED OVER FROM `main` WHEN THE BRANCH WAS CREATED. IN BOTH CASES THE WORKFLOW WILL AUTOMATICALLY COMMIT AN UPDATED CHECKSUM BACK TO YOUR BRANCH. YOU MUST RUN `git pull` BEFORE MAKING ANY FURTHER LOCAL CHANGES OR PUSHES, OTHERWISE YOUR NEXT PUSH WILL BE REJECTED DUE TO DIVERGED HISTORY.**
 
@@ -406,7 +411,7 @@ When a new GemsPy release is published, the `notify-gemspy-release.yml` workflow
 |---|---|
 | GEMS | Update the `gemspy` pin in `pyproject.toml` (use process LT-02 or DOC-02 as applicable) |
 | AntaresLegacy Converter | Run A2G-04 process — test and update the GemsPy pin |
-| GEMS-ViewsBuilder | Update the GemsPy dependency (external repository, not part of this ecosystem) |
+| GEMS-ViewsBuilder | Update the GemsPy dependency |
 
 Each issue includes a per-repo triage checklist. Duplicate issues for the same GemsPy version are suppressed automatically.
 
