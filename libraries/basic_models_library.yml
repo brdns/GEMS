@@ -239,3 +239,5 @@ library:
       objective-contributions:
         - id: objective
           expression: sum(slack * slack_penalty)
+
+# Trial of the checksum workflow, step 1.
